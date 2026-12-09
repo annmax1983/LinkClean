@@ -1,6 +1,6 @@
 # VKT LinkClean
 
-Remove utm_*, fbclid, gclid and other tracking parameters from a link before you share it. Everything runs on the device: no account, no analytics, no server.
+Remove utm_*, fbclid, gclid and other tracking parameters from a link before you share it. Link cleaning runs entirely on the device: no account, no analytics, and no links are uploaded. Optional Pro licence checks contact the licence server as described in the privacy policy.
 
 ## What it does
 
@@ -29,7 +29,7 @@ npm install
 npm run locales     # regenerate the six _locales files from tools/make-locales.js
 npm run icons       # bake icons/ + assets/icon-master.png
 npm run build       # minify and write publish/linkclean-v<version>.zip
-npm test            # 51 assertions: cleaning, unwrap, site rules, text mode, i18n, popup wiring, manifest
+npm test            # 67 assertions: cleaning, unwrap, site rules, text mode, i18n, popup wiring, manifest
 ```
 
 `npm run icons:preview` writes `assets/icon-preview.png` (three glyph candidates at 220/64/48/32/16) without touching `icons/`.
