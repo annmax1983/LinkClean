@@ -64,7 +64,7 @@
 
 ## 対応ブラウザ
 
-Chrome と Edge（Manifest V3、Chrome 116 以降）。Firefox 版は計画中です。
+Microsoft Edge 版は公開済みで、Chrome ウェブストアと Firefox 版は準備中です（Manifest V3、Chrome 116 以降）。Firefox 版は別のリポジトリで開発が完了しています。
 
 ## 開発
 

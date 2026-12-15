@@ -64,7 +64,7 @@ Kein Content-Skript, kein `<all_urls>`-Hostzugriff, keine `tabs`- und keine `dow
 
 ## Unterstützte Browser
 
-Chrome und Edge (Manifest V3, Chrome 116+). Eine Firefox-Version ist geplant.
+Das Microsoft-Edge-Add-On ist verfügbar; Chrome Web Store und Firefox-Add-On sind noch in Vorbereitung (Manifest V3, Chrome 116+). Die Version für Firefox ist in einem eigenen Repository fertiggestellt.
 
 ## Entwicklung
 

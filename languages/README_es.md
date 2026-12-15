@@ -64,7 +64,7 @@ Sin content script, sin acceso a `<all_urls>`, sin permiso `tabs` y sin permiso 
 
 ## Navegadores compatibles
 
-Chrome y Edge (Manifest V3, Chrome 116+). La versión para Firefox está en preparación.
+La extensión para Microsoft Edge ya está publicada; Chrome Web Store y los complementos de Firefox aún están en preparación (Manifest V3, Chrome 116+). La versión para Firefox está terminada en un repositorio propio.
 
 ## Desarrollo
 

@@ -8,7 +8,7 @@ Remove utm_*, fbclid, gclid and other tracking parameters from a link before you
 - Copies the result as a plain URL or as a Markdown `[title](url)` link. Auto-copy is a setting.
 - Batch mode takes a list of URLs **or a paragraph with links inside it**, with TXT / CSV / JSON export.
 - Optional `#fragment` stripping, plus an opt-in "copy the clean link for me" switch.
-- Keeps functional parameters: only known tracking names and the `utm_` / `ga_` / `fbclid` / `gclid` families are removed.
+- Keeps functional parameters: only the 61 built-in exact names (`fbclid`, `gclid`, `_ga`, …) and the 12 prefix families (`utm_` / `ga_` / `mtm_` / `piwik_` / `_hs` / `spm_`, …) are removed.
 - History keeps the original URL next to the clean one, so a clean can be undone.
 
 **Pro** adds:
@@ -29,7 +29,7 @@ npm install
 npm run locales     # regenerate the six _locales files from tools/make-locales.js
 npm run icons       # bake icons/ + assets/icon-master.png
 npm run build       # minify and write publish/linkclean-v<version>.zip
-npm test            # 67 assertions: cleaning, unwrap, site rules, text mode, i18n, popup wiring, manifest
+npm test            # 73 tests: cleaning, unwrap, site rules, text mode, i18n, popup wiring, manifest
 ```
 
 `npm run icons:preview` writes `assets/icon-preview.png` (three glyph candidates at 220/64/48/32/16) without touching `icons/`.
@@ -50,7 +50,7 @@ Writes five 1280×800 shots (the size Chrome Web Store and Edge Add-ons require)
 
 ## Repo split
 
-This repository builds the Chrome/Edge package (`background.service_worker`). The Firefox twin lives in `codeup/VKT LinkClean` and differs only in `manifest.json` (event page instead of a worker), the `chrome.*` → `browser.*` namespace, and the packaging script. HTML and README stay in this repo only.
+This repository builds the Chrome/Edge package (`background.service_worker`). The Firefox twin lives in `codeup/VKT LinkClean`. Beyond `manifest.json` (event page instead of a worker), the `chrome.*` → `browser.*` namespace and the packaging script, the Firefox build carries a data-collection consent layer the Chrome build has no equivalent of: `license.js` checks `permissions.getAll()` before any licence request, and activation is handed to `background.js` because Firefox closes the popup under the consent prompt (bug 1798454). `common.js` is kept byte-identical between the two. HTML and README stay in this repo only.
 
 ## Layout
 

@@ -64,7 +64,7 @@
 
 ## 支持浏览器
 
-Chrome 与 Edge（Manifest V3，Chrome 116+）。Firefox 版在计划中。
+Microsoft Edge 版已上架，Chrome 网上应用店与 Firefox 加载项仍在准备中（Manifest V3，Chrome 116+）。Firefox 版已在独立仓库完成开发。
 
 ## 开发
 

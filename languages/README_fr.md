@@ -64,7 +64,7 @@ Pas de content script, pas d'accès `<all_urls>`, pas d'autorisation `tabs`, pas
 
 ## Navigateurs pris en charge
 
-Chrome et Edge (Manifest V3, Chrome 116+). Une version Firefox est prévue.
+L'extension Microsoft Edge est publiée ; le Chrome Web Store et le module Firefox sont encore en préparation (Manifest V3, Chrome 116+). La version Firefox est finalisée dans un dépôt dédié.
 
 ## Développement
 
